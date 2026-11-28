@@ -1,28 +1,40 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T14:52:25.654Z",
+  "generatedAt": "2026-11-28T21:55:59.340Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-02-03",
-      "lastCheckedDate": "2016-02-02"
+      "nextDate": "2016-02-04",
+      "lastCheckedDate": "2016-02-03"
     },
     "lastRun": [
       {
-        "start": "2026-11-22",
-        "end": "2026-11-28",
+        "start": "2026-11-23",
+        "end": "2026-11-29",
         "kind": "recent",
-        "checkedAt": "2026-11-28T14:52:25.654Z",
+        "checkedAt": "2026-11-28T21:55:59.340Z",
         "status": "success",
-        "drawCount": 63
+        "drawCount": 55
       },
       {
-        "start": "2016-02-02",
-        "end": "2016-02-02",
+        "start": "2016-02-03",
+        "end": "2016-02-03",
         "kind": "backfill",
-        "checkedAt": "2026-11-28T14:52:25.654Z",
+        "checkedAt": "2026-11-28T21:55:59.340Z",
         "status": "success",
         "drawCount": 9
+      },
+      {
+        "provider": "https://lottobalita.com/3d-lotto/",
+        "date": "2026-11-29",
+        "status": "success",
+        "drawCount": 0
+      },
+      {
+        "provider": "https://lottobalita.com/2d-lotto/",
+        "date": "2026-11-29",
+        "status": "success",
+        "drawCount": 0
       }
     ],
     "counts": {
@@ -32,9 +44,9 @@
         "OfficialConfirmed": 19
       },
       "645": {
-        "LegacyUnverified": 1585,
+        "LegacyUnverified": 1584,
         "Provisional": 0,
-        "OfficialConfirmed": 17
+        "OfficialConfirmed": 18
       },
       "649": {
         "LegacyUnverified": 1577,
@@ -42,9 +54,9 @@
         "OfficialConfirmed": 19
       },
       "655": {
-        "LegacyUnverified": 1584,
+        "LegacyUnverified": 1583,
         "Provisional": 0,
-        "OfficialConfirmed": 19
+        "OfficialConfirmed": 20
       },
       "658": {
         "LegacyUnverified": 1523,
@@ -52,19 +64,19 @@
         "OfficialConfirmed": 14
       },
       "3d": {
-        "LegacyUnverified": 11184,
+        "LegacyUnverified": 11181,
         "Provisional": 0,
-        "OfficialConfirmed": 129
+        "OfficialConfirmed": 132
       },
       "2d": {
-        "LegacyUnverified": 10957,
+        "LegacyUnverified": 10954,
         "Provisional": 0,
-        "OfficialConfirmed": 129
+        "OfficialConfirmed": 132
       },
       "4d": {
-        "LegacyUnverified": 1521,
+        "LegacyUnverified": 1520,
         "Provisional": 0,
-        "OfficialConfirmed": 17
+        "OfficialConfirmed": 18
       },
       "6d": {
         "LegacyUnverified": 1510,
@@ -142911,12 +142923,12 @@
       "drawTime": "2PM",
       "combination": "25-04",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results#android-asset-seed-2d",
-      "provider": "Android asset snapshot",
-      "observedAt": "2026-11-21T06:40:55.128Z",
-      "revision": "ac989255fb8085f80bc97815"
+      "winners": 185,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-11-28T21:56:01.871Z",
+      "revision": "d98093fbec8b1028db6ee068"
     },
     {
       "gameId": "2d",
@@ -142924,12 +142936,12 @@
       "drawTime": "5PM",
       "combination": "27-23",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results#android-asset-seed-2d",
-      "provider": "Android asset snapshot",
-      "observedAt": "2026-11-21T06:40:55.128Z",
-      "revision": "e2b391722909144b15c1510e"
+      "winners": 102,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-11-28T21:56:01.871Z",
+      "revision": "a88b0c0d902cdfdbfe5caefe"
     },
     {
       "gameId": "2d",
@@ -142937,12 +142949,12 @@
       "drawTime": "9PM",
       "combination": "29-29",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results#android-asset-seed-2d",
-      "provider": "Android asset snapshot",
-      "observedAt": "2026-11-21T06:40:55.128Z",
-      "revision": "86cb212e6e2b4fe9339a9844"
+      "winners": 1064,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-11-28T21:56:01.871Z",
+      "revision": "19ee1f400c256e2375bb2c4b"
     },
     {
       "gameId": "2d",
