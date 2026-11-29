@@ -1,40 +1,28 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T13:03:52.527Z",
+  "generatedAt": "2026-11-29T14:52:37.395Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-02-07",
-      "lastCheckedDate": "2016-02-06"
+      "nextDate": "2016-02-08",
+      "lastCheckedDate": "2016-02-07"
     },
     "lastRun": [
       {
         "start": "2026-11-23",
         "end": "2026-11-29",
         "kind": "recent",
-        "checkedAt": "2026-11-29T13:03:52.527Z",
+        "checkedAt": "2026-11-29T14:52:37.395Z",
         "status": "success",
-        "drawCount": 55
+        "drawCount": 63
       },
       {
-        "start": "2016-02-06",
-        "end": "2016-02-06",
+        "start": "2016-02-07",
+        "end": "2016-02-07",
         "kind": "backfill",
-        "checkedAt": "2026-11-29T13:03:52.527Z",
+        "checkedAt": "2026-11-29T14:52:37.395Z",
         "status": "success",
-        "drawCount": 9
-      },
-      {
-        "provider": "https://lottobalita.com/3d-lotto/",
-        "date": "2026-11-29",
-        "status": "success",
-        "drawCount": 0
-      },
-      {
-        "provider": "https://lottobalita.com/2d-lotto/",
-        "date": "2026-11-29",
-        "status": "success",
-        "drawCount": 0
+        "drawCount": 8
       }
     ],
     "counts": {
@@ -49,9 +37,9 @@
         "OfficialConfirmed": 19
       },
       "649": {
-        "LegacyUnverified": 1576,
+        "LegacyUnverified": 1575,
         "Provisional": 0,
-        "OfficialConfirmed": 20
+        "OfficialConfirmed": 22
       },
       "655": {
         "LegacyUnverified": 1582,
@@ -59,19 +47,19 @@
         "OfficialConfirmed": 21
       },
       "658": {
-        "LegacyUnverified": 1522,
+        "LegacyUnverified": 1521,
         "Provisional": 0,
-        "OfficialConfirmed": 15
+        "OfficialConfirmed": 17
       },
       "3d": {
-        "LegacyUnverified": 11172,
+        "LegacyUnverified": 11169,
         "Provisional": 0,
-        "OfficialConfirmed": 141
+        "OfficialConfirmed": 147
       },
       "2d": {
-        "LegacyUnverified": 10945,
+        "LegacyUnverified": 10942,
         "Provisional": 0,
-        "OfficialConfirmed": 141
+        "OfficialConfirmed": 147
       },
       "4d": {
         "LegacyUnverified": 1519,

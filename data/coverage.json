@@ -1,10 +1,26 @@
 {
   "schemaVersion": 1,
   "backfill": {
-    "nextDate": "2016-02-07",
-    "lastCheckedDate": "2016-02-06"
+    "nextDate": "2016-02-08",
+    "lastCheckedDate": "2016-02-07"
   },
   "queries": [
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "kind": "recent",
+      "checkedAt": "2026-11-29T14:52:37.395Z",
+      "status": "success",
+      "drawCount": 63
+    },
+    {
+      "start": "2016-02-07",
+      "end": "2016-02-07",
+      "kind": "backfill",
+      "checkedAt": "2026-11-29T14:52:37.395Z",
+      "status": "success",
+      "drawCount": 8
+    },
     {
       "start": "2026-11-23",
       "end": "2026-11-29",
@@ -696,25 +712,9 @@
       "date": "2026-11-23",
       "status": "success",
       "drawCount": 0
-    },
-    {
-      "start": "2026-11-17",
-      "end": "2026-11-23",
-      "kind": "recent",
-      "checkedAt": "2026-11-22T18:20:02.040Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-01-11",
-      "end": "2016-01-11",
-      "kind": "backfill",
-      "checkedAt": "2026-11-22T18:20:02.040Z",
-      "status": "success",
-      "drawCount": 9
     }
   ],
-  "updatedAt": "2026-11-29T13:03:52.527Z",
+  "updatedAt": "2026-11-29T14:52:37.395Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
