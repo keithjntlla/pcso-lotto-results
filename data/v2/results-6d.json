@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T17:59:06.992Z",
+  "generatedAt": "2026-12-01T07:33:25.636Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-02-13",
-      "lastCheckedDate": "2016-02-12"
+      "nextDate": "2016-02-14",
+      "lastCheckedDate": "2016-02-13"
     },
     "lastRun": [
       {
         "start": "2026-11-25",
         "end": "2026-12-01",
         "kind": "recent",
-        "checkedAt": "2026-11-30T17:59:06.992Z",
+        "checkedAt": "2026-12-01T07:33:25.636Z",
         "status": "success",
         "drawCount": 53
       },
       {
-        "start": "2016-02-12",
-        "end": "2016-02-12",
+        "start": "2016-02-13",
+        "end": "2016-02-13",
         "kind": "backfill",
-        "checkedAt": "2026-11-30T17:59:06.992Z",
+        "checkedAt": "2026-12-01T07:33:25.636Z",
         "status": "success",
         "drawCount": 9
       },
@@ -39,9 +39,9 @@
     ],
     "counts": {
       "642": {
-        "LegacyUnverified": 1572,
+        "LegacyUnverified": 1571,
         "Provisional": 0,
-        "OfficialConfirmed": 23
+        "OfficialConfirmed": 24
       },
       "645": {
         "LegacyUnverified": 1580,
@@ -54,9 +54,9 @@
         "OfficialConfirmed": 24
       },
       "655": {
-        "LegacyUnverified": 1580,
+        "LegacyUnverified": 1579,
         "Provisional": 0,
-        "OfficialConfirmed": 24
+        "OfficialConfirmed": 25
       },
       "658": {
         "LegacyUnverified": 1520,
@@ -64,14 +64,14 @@
         "OfficialConfirmed": 18
       },
       "3d": {
-        "LegacyUnverified": 11154,
+        "LegacyUnverified": 11151,
         "Provisional": 0,
-        "OfficialConfirmed": 165
+        "OfficialConfirmed": 168
       },
       "2d": {
-        "LegacyUnverified": 10927,
+        "LegacyUnverified": 10924,
         "Provisional": 0,
-        "OfficialConfirmed": 165
+        "OfficialConfirmed": 168
       },
       "4d": {
         "LegacyUnverified": 1516,
@@ -79,9 +79,9 @@
         "OfficialConfirmed": 23
       },
       "6d": {
-        "LegacyUnverified": 1506,
+        "LegacyUnverified": 1505,
         "Provisional": 0,
-        "OfficialConfirmed": 23
+        "OfficialConfirmed": 24
       }
     }
   },
@@ -19722,12 +19722,12 @@
       "drawTime": "9PM",
       "combination": "3-7-2-9-6-1",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results#android-asset-seed-6d",
-      "provider": "Android asset snapshot",
-      "observedAt": "2026-11-21T06:40:55.157Z",
-      "revision": "73e9d45f6fe6f641029a572d"
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-01T07:33:29.204Z",
+      "revision": "3b2db5258c6e284b155374b4"
     },
     {
       "gameId": "6d",
