@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T16:53:35.707Z",
+  "generatedAt": "2026-12-05T22:56:45.649Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-02-26",
-      "lastCheckedDate": "2016-02-25"
+      "nextDate": "2016-02-27",
+      "lastCheckedDate": "2016-02-26"
     },
     "lastRun": [
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
         "kind": "recent",
-        "checkedAt": "2026-12-05T16:53:35.707Z",
+        "checkedAt": "2026-12-05T22:56:45.649Z",
         "status": "success",
         "drawCount": 55
       },
       {
-        "start": "2016-02-25",
-        "end": "2016-02-25",
+        "start": "2016-02-26",
+        "end": "2016-02-26",
         "kind": "backfill",
-        "checkedAt": "2026-12-05T16:53:35.707Z",
+        "checkedAt": "2026-12-05T22:56:45.649Z",
         "status": "success",
         "drawCount": 9
       },
@@ -44,9 +44,9 @@
         "OfficialConfirmed": 31
       },
       "645": {
-        "LegacyUnverified": 1575,
+        "LegacyUnverified": 1574,
         "Provisional": 0,
-        "OfficialConfirmed": 30
+        "OfficialConfirmed": 31
       },
       "649": {
         "LegacyUnverified": 1568,
@@ -59,24 +59,24 @@
         "OfficialConfirmed": 32
       },
       "658": {
-        "LegacyUnverified": 1517,
+        "LegacyUnverified": 1516,
         "Provisional": 0,
-        "OfficialConfirmed": 23
+        "OfficialConfirmed": 24
       },
       "3d": {
-        "LegacyUnverified": 11118,
+        "LegacyUnverified": 11115,
         "Provisional": 0,
-        "OfficialConfirmed": 216
+        "OfficialConfirmed": 219
       },
       "2d": {
-        "LegacyUnverified": 10891,
+        "LegacyUnverified": 10888,
         "Provisional": 0,
-        "OfficialConfirmed": 216
+        "OfficialConfirmed": 219
       },
       "4d": {
-        "LegacyUnverified": 1511,
+        "LegacyUnverified": 1510,
         "Provisional": 0,
-        "OfficialConfirmed": 30
+        "OfficialConfirmed": 31
       },
       "6d": {
         "LegacyUnverified": 1501,
