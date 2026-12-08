@@ -1,10 +1,38 @@
 {
   "schemaVersion": 1,
   "backfill": {
-    "nextDate": "2016-03-05",
-    "lastCheckedDate": "2016-03-04"
+    "nextDate": "2016-03-06",
+    "lastCheckedDate": "2016-03-05"
   },
   "queries": [
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "kind": "recent",
+      "checkedAt": "2026-12-08T05:33:57.838Z",
+      "status": "unavailable",
+      "drawCount": 0
+    },
+    {
+      "start": "2016-03-05",
+      "end": "2016-03-05",
+      "kind": "backfill",
+      "checkedAt": "2026-12-08T05:33:57.838Z",
+      "status": "unavailable",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-08",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-08",
+      "status": "success",
+      "drawCount": 0
+    },
     {
       "start": "2026-12-02",
       "end": "2026-12-08",
@@ -684,37 +712,9 @@
       "checkedAt": "2026-11-29T21:57:04.793Z",
       "status": "success",
       "drawCount": 9
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-11-30",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-11-30",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "start": "2026-11-23",
-      "end": "2026-11-29",
-      "kind": "recent",
-      "checkedAt": "2026-11-29T14:52:37.395Z",
-      "status": "success",
-      "drawCount": 63
-    },
-    {
-      "start": "2016-02-07",
-      "end": "2016-02-07",
-      "kind": "backfill",
-      "checkedAt": "2026-11-29T14:52:37.395Z",
-      "status": "success",
-      "drawCount": 8
     }
   ],
-  "updatedAt": "2026-12-07T18:04:32.046Z",
+  "updatedAt": "2026-12-08T05:33:57.838Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
@@ -760,6 +760,16 @@
       "start": "2016-02-23",
       "end": "2016-02-23",
       "checkedAt": "2026-12-05T06:46:15.389Z"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "checkedAt": "2026-12-08T05:33:57.838Z"
+    },
+    {
+      "start": "2016-03-05",
+      "end": "2016-03-05",
+      "checkedAt": "2026-12-08T05:33:57.838Z"
     }
   ]
 }
