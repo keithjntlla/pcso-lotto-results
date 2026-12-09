@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T19:49:17.723Z",
+  "generatedAt": "2026-12-09T23:12:35.276Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-03-10",
-      "lastCheckedDate": "2016-03-09"
+      "nextDate": "2016-03-11",
+      "lastCheckedDate": "2016-03-10"
     },
     "lastRun": [
       {
         "start": "2026-12-04",
         "end": "2026-12-10",
         "kind": "recent",
-        "checkedAt": "2026-12-09T19:49:17.723Z",
+        "checkedAt": "2026-12-09T23:12:35.276Z",
         "status": "success",
         "drawCount": 44
       },
       {
-        "start": "2016-03-09",
-        "end": "2016-03-09",
+        "start": "2016-03-10",
+        "end": "2016-03-10",
         "kind": "backfill",
-        "checkedAt": "2026-12-09T19:49:17.723Z",
+        "checkedAt": "2026-12-09T23:12:35.276Z",
         "status": "success",
         "drawCount": 9
       },
@@ -39,9 +39,9 @@
     ],
     "counts": {
       "642": {
-        "LegacyUnverified": 1563,
+        "LegacyUnverified": 1562,
         "Provisional": 0,
-        "OfficialConfirmed": 35
+        "OfficialConfirmed": 36
       },
       "645": {
         "LegacyUnverified": 1570,
@@ -49,9 +49,9 @@
         "OfficialConfirmed": 37
       },
       "649": {
-        "LegacyUnverified": 1564,
+        "LegacyUnverified": 1563,
         "Provisional": 0,
-        "OfficialConfirmed": 36
+        "OfficialConfirmed": 37
       },
       "655": {
         "LegacyUnverified": 1570,
@@ -64,14 +64,14 @@
         "OfficialConfirmed": 27
       },
       "3d": {
-        "LegacyUnverified": 11088,
+        "LegacyUnverified": 11085,
         "Provisional": 0,
-        "OfficialConfirmed": 255
+        "OfficialConfirmed": 258
       },
       "2d": {
-        "LegacyUnverified": 10861,
+        "LegacyUnverified": 10858,
         "Provisional": 0,
-        "OfficialConfirmed": 255
+        "OfficialConfirmed": 258
       },
       "4d": {
         "LegacyUnverified": 1506,
@@ -79,9 +79,9 @@
         "OfficialConfirmed": 37
       },
       "6d": {
-        "LegacyUnverified": 1497,
+        "LegacyUnverified": 1496,
         "Provisional": 0,
-        "OfficialConfirmed": 35
+        "OfficialConfirmed": 36
       }
     }
   },
@@ -20475,13 +20475,13 @@
       "date": "2016-03-10",
       "drawTime": "9PM",
       "combination": "34-27-07-15-24-19",
-      "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results#android-asset-seed-642",
-      "provider": "Android asset snapshot",
-      "observedAt": "2026-11-21T06:40:55.176Z",
-      "revision": "2f17dbb1efa4a2768d032527"
+      "jackpotCentavos": 740528400,
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-09T23:12:39.588Z",
+      "revision": "a41e808301ae210498a93917"
     },
     {
       "gameId": "642",
