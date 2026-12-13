@@ -1,10 +1,38 @@
 {
   "schemaVersion": 1,
   "backfill": {
-    "nextDate": "2016-03-20",
-    "lastCheckedDate": "2016-03-19"
+    "nextDate": "2016-03-21",
+    "lastCheckedDate": "2016-03-20"
   },
   "queries": [
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "kind": "recent",
+      "checkedAt": "2026-12-13T23:36:06.324Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-20",
+      "end": "2016-03-20",
+      "kind": "backfill",
+      "checkedAt": "2026-12-13T23:36:06.324Z",
+      "status": "success",
+      "drawCount": 8
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-14",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-14",
+      "status": "success",
+      "drawCount": 0
+    },
     {
       "start": "2026-12-08",
       "end": "2026-12-14",
@@ -684,37 +712,9 @@
       "checkedAt": "2026-12-05T06:46:15.389Z",
       "status": "unavailable",
       "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-05",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-05",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-12-05",
-      "kind": "recent",
-      "checkedAt": "2026-12-04T23:40:30.447Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-02-22",
-      "end": "2016-02-22",
-      "kind": "backfill",
-      "checkedAt": "2026-12-04T23:40:30.447Z",
-      "status": "success",
-      "drawCount": 9
     }
   ],
-  "updatedAt": "2026-12-13T20:44:22.090Z",
+  "updatedAt": "2026-12-13T23:36:06.324Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
