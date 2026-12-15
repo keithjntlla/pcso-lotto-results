@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T00:07:23.355Z",
+  "generatedAt": "2026-12-15T11:53:54.519Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
-      "nextDate": "2016-03-23",
-      "lastCheckedDate": "2016-03-22"
+      "nextDate": "2016-03-24",
+      "lastCheckedDate": "2016-03-23"
     },
     "lastRun": [
       {
         "start": "2026-12-09",
         "end": "2026-12-15",
         "kind": "recent",
-        "checkedAt": "2026-12-15T00:07:23.355Z",
+        "checkedAt": "2026-12-15T11:53:54.519Z",
         "status": "success",
         "drawCount": 53
       },
       {
-        "start": "2016-03-22",
-        "end": "2016-03-22",
+        "start": "2016-03-23",
+        "end": "2016-03-23",
         "kind": "backfill",
-        "checkedAt": "2026-12-15T00:07:23.355Z",
+        "checkedAt": "2026-12-15T11:53:54.519Z",
         "status": "success",
         "drawCount": 9
       },
@@ -44,9 +44,9 @@
         "OfficialConfirmed": 44
       },
       "645": {
-        "LegacyUnverified": 1565,
+        "LegacyUnverified": 1564,
         "Provisional": 0,
-        "OfficialConfirmed": 44
+        "OfficialConfirmed": 45
       },
       "649": {
         "LegacyUnverified": 1558,
@@ -54,9 +54,9 @@
         "OfficialConfirmed": 45
       },
       "655": {
-        "LegacyUnverified": 1565,
+        "LegacyUnverified": 1564,
         "Provisional": 0,
-        "OfficialConfirmed": 45
+        "OfficialConfirmed": 46
       },
       "658": {
         "LegacyUnverified": 1510,
@@ -64,19 +64,19 @@
         "OfficialConfirmed": 34
       },
       "3d": {
-        "LegacyUnverified": 11049,
+        "LegacyUnverified": 11046,
         "Provisional": 0,
-        "OfficialConfirmed": 312
+        "OfficialConfirmed": 315
       },
       "2d": {
-        "LegacyUnverified": 10822,
+        "LegacyUnverified": 10819,
         "Provisional": 0,
-        "OfficialConfirmed": 312
+        "OfficialConfirmed": 315
       },
       "4d": {
-        "LegacyUnverified": 1501,
+        "LegacyUnverified": 1500,
         "Provisional": 0,
-        "OfficialConfirmed": 44
+        "OfficialConfirmed": 45
       },
       "6d": {
         "LegacyUnverified": 1491,
@@ -144587,12 +144587,12 @@
       "drawTime": "2PM",
       "combination": "5-8-8",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results/blob/main/data/results.json",
-      "provider": "Legacy shared feed",
-      "observedAt": "2026-11-21T06:40:55.056Z",
-      "revision": "9adf4db8769cc4025e1f10d2"
+      "winners": 396,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-15T11:53:57.840Z",
+      "revision": "e2d31c882cda596cfd3e7d02"
     },
     {
       "gameId": "3d",
@@ -144600,12 +144600,12 @@
       "drawTime": "5PM",
       "combination": "5-3-9",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results/blob/main/data/results.json",
-      "provider": "Legacy shared feed",
-      "observedAt": "2026-11-21T06:40:55.056Z",
-      "revision": "39e8cf8a084a1a1eeff521c1"
+      "winners": 316,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-15T11:53:57.840Z",
+      "revision": "63fe2cd88cd72056e88b149c"
     },
     {
       "gameId": "3d",
@@ -144613,12 +144613,12 @@
       "drawTime": "9PM",
       "combination": "4-4-1",
       "jackpotCentavos": null,
-      "winners": null,
-      "confirmation": "LegacyUnverified",
-      "sourceUrl": "https://github.com/keithjntlla/pcso-lotto-results/blob/main/data/results.json",
-      "provider": "Legacy shared feed",
-      "observedAt": "2026-11-21T06:40:55.056Z",
-      "revision": "de7d5f341f66b68e557086d5"
+      "winners": 1206,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-15T11:53:57.840Z",
+      "revision": "4cb2de19fce19576d52e55e9"
     },
     {
       "gameId": "3d",
