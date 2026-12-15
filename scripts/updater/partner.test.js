@@ -26,3 +26,9 @@ test('equivalent six-ball order preserves existing confirmed financials', () => 
   const d = mergeDraws([old],[partner])[0];
   assert.equal(d.conflict,false);assert.equal(d.jackpotCentavos,12345);assert.equal(d.winners,2);
 });
+test('known official financial disagreement is visible and preserves main PCSO', () => {
+  const partner = parsePartner(page([{...row,jackpot:43872808.25}]),'month','2026-12')[0];
+  const main = {...partner,sourceUrl:OFFICIAL,jackpotCentavos:12345,observedAt:'2026-12-15T00:00:00Z'};
+  const merged = mergeDraws([main],[partner])[0];
+  assert.equal(merged.conflict,true);assert.equal(merged.jackpotCentavos,12345);
+});

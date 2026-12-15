@@ -257,7 +257,10 @@ function mergeDraws(existing, incoming) {
     if (old && d.observedAt < old.observedAt && d.confirmation === old.confirmation) continue;
     const same = old && normalizeCombination(d.gameId, old.combination)?.split('-').sort().join('-') === normalizeCombination(d.gameId, d.combination)?.split('-').sort().join('-');
     const sameNumbers = old && (d.gameId.endsWith('d') ? old.combination === d.combination : same);
-    if (old && old.sourceUrl && d.sourceUrl && d.confirmation === 'OfficialConfirmed' && !sameNumbers &&
+    const financialDisagreement = old?.confirmation === 'OfficialConfirmed' &&
+      ((old.jackpotCentavos != null && d.jackpotCentavos != null && old.jackpotCentavos !== d.jackpotCentavos) ||
+       (old.winners != null && d.winners != null && old.winners !== d.winners));
+    if (old && old.sourceUrl && d.sourceUrl && d.confirmation === 'OfficialConfirmed' && (!sameNumbers || financialDisagreement) &&
         new URL(old.sourceUrl).host !== new URL(d.sourceUrl).host) {
       const preferred = old.confirmation === 'OfficialConfirmed' && old.sourceUrl === OFFICIAL ? old : d;
       map.set(key(d), { ...preferred, conflict: true });
