@@ -254,12 +254,24 @@ function mergeDraws(existing, incoming) {
   const map = new Map(existing.map((d) => [key(d), d]));
   for (const d of incoming) {
     const old = map.get(key(d));
+    if (old && d.observedAt < old.observedAt && d.confirmation === old.confirmation) continue;
+    const same = old && normalizeCombination(d.gameId, old.combination)?.split('-').sort().join('-') === normalizeCombination(d.gameId, d.combination)?.split('-').sort().join('-');
+    const sameNumbers = old && (d.gameId.endsWith('d') ? old.combination === d.combination : same);
+    if (old && old.sourceUrl && d.sourceUrl && d.confirmation === 'OfficialConfirmed' && !sameNumbers &&
+        new URL(old.sourceUrl).host !== new URL(d.sourceUrl).host) {
+      const preferred = old.confirmation === 'OfficialConfirmed' && old.sourceUrl === OFFICIAL ? old : d;
+      map.set(key(d), { ...preferred, conflict: true });
+      continue;
+    }
     if (
       !old ||
       rank[d.confirmation] > rank[old.confirmation] ||
       (d.confirmation === "OfficialConfirmed" && d.revision !== old.revision)
     )
-      map.set(key(d), d);
+      map.set(key(d), { ...d,
+        conflict: d.conflict || (old?.conflict && d.sourceUrl !== OFFICIAL) || false,
+        jackpotCentavos: d.jackpotCentavos ?? (sameNumbers && old?.confirmation === d.confirmation ? old.jackpotCentavos : null),
+        winners: d.winners ?? (sameNumbers && old?.confirmation === d.confirmation ? old.winners : null) });
   }
   return [...map.values()].sort(
     (a, b) =>
@@ -271,7 +283,7 @@ function mergeDraws(existing, incoming) {
 function updateLegacy(existing, draws) {
   const map = new Map(existing.map((r) => [r.date, { ...r }]));
   for (const d of draws) {
-    if (d.confirmation !== "OfficialConfirmed" || !d.combination) continue;
+    if (d.confirmation !== "OfficialConfirmed" || d.conflict || !d.combination) continue;
     let row = map.get(d.date) || {
       date: d.date,
       draw2pm: "--",

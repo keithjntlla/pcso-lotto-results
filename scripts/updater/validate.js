@@ -40,9 +40,9 @@ function validate(dataDir = path.join(__dirname, "../../data")) {
       assert.ok(!keys.has(key), key);
       keys.add(key);
       if (d.confirmation === "OfficialConfirmed") {
-        assert.equal(d.sourceUrl, OFFICIAL);
+        assert.ok(d.sourceUrl === OFFICIAL || /^https:\/\/lottomatik\.pcso\.gov\.ph\/lotto-results\/\d{4}(?:\/\d{2}|-\d{2}-\d{2})$/.test(d.sourceUrl));
         if (game.endsWith("d")) assert.equal(d.jackpotCentavos, null);
-        official.push(d);
+        if (!d.conflict) official.push(d);
       }
     }
     const legacy = JSON.parse(

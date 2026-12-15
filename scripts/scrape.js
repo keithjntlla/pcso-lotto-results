@@ -16,6 +16,7 @@ const {
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
 const V2 = path.join(DATA, "v2");
+const { partnerRange } = require('./updater/partner');
 const filename = (g) => (g === "3d" ? "results.json" : `results-${g}.json`);
 const read = (p, fallback) =>
   fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : fallback;
@@ -173,7 +174,11 @@ async function run() {
   const attempts = [];
   async function query(start, end, kind) {
     try {
-      const draws = await client.range(start, end);
+      let draws = await client.range(start, end);
+      if (client.unavailable) {
+        const partner = await partnerRange(start, end);
+        if (partner.length) { draws = partner; client.unavailable = false; }
+      }
       incoming.push(...draws);
       const info = {
         start,
@@ -188,6 +193,14 @@ async function run() {
       return true;
     } catch (e) {
       client.html = null;
+      try {
+        const draws = await partnerRange(start, end);
+        if (draws.length) {
+          incoming.push(...draws);
+          const info = { start, end, kind, checkedAt: now, status: 'success', provider: 'PCSO LottoMatik', drawCount: draws.length, mainSourceError: e.message };
+          attempts.push(info); console.log(JSON.stringify(info)); return true;
+        }
+      } catch (partnerError) { e.message += `; ${partnerError.message}`; }
       const info = {
         start,
         end,
@@ -280,7 +293,7 @@ async function run() {
       legacyPath,
       updateLegacy(
         read(legacyPath, []),
-        incoming.filter((d) => d.gameId === game),
+        all.filter((d) => d.gameId === game),
       ),
     );
   }
