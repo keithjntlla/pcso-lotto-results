@@ -9,6 +9,34 @@
       "start": "2026-12-10",
       "end": "2026-12-16",
       "kind": "recent",
+      "checkedAt": "2026-12-16T05:42:31.688Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-16T05:42:31.688Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-16",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-16",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "kind": "recent",
       "checkedAt": "2026-12-16T01:48:45.180Z",
       "status": "success",
       "drawCount": 54
@@ -680,37 +708,9 @@
       "checkedAt": "2026-12-06T14:59:17.451Z",
       "status": "success",
       "drawCount": 9
-    },
-    {
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "kind": "recent",
-      "checkedAt": "2026-12-06T13:00:11.951Z",
-      "status": "success",
-      "drawCount": 55
-    },
-    {
-      "start": "2016-02-28",
-      "end": "2016-02-28",
-      "kind": "backfill",
-      "checkedAt": "2026-12-06T13:00:11.951Z",
-      "status": "success",
-      "drawCount": 8
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-06",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-06",
-      "status": "success",
-      "drawCount": 0
     }
   ],
-  "updatedAt": "2026-12-16T01:48:45.180Z",
+  "updatedAt": "2026-12-16T05:42:31.688Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
