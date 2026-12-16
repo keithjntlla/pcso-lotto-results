@@ -1,266 +1,89 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T23:04:09.931Z",
+  "generatedAt": "2026-12-16T01:48:45.180Z",
   "coverage": {
     "historicalStart": "2016-01-01",
-    "partnerReconciliation": {
-      "checkedAt": "2026-12-15T23:04:09.931Z",
-      "provider": "PCSO LottoMatik",
-      "months": [
-        {
-          "month": "2023-01",
-          "count": 271
-        },
-        {
-          "month": "2023-02",
-          "count": 252
-        },
-        {
-          "month": "2023-03",
-          "count": 279
-        },
-        {
-          "month": "2023-04",
-          "count": 234
-        },
-        {
-          "month": "2023-05",
-          "count": 280
-        },
-        {
-          "month": "2023-06",
-          "count": 270
-        },
-        {
-          "month": "2023-07",
-          "count": 278
-        },
-        {
-          "month": "2023-08",
-          "count": 280
-        },
-        {
-          "month": "2023-09",
-          "count": 270
-        },
-        {
-          "month": "2023-10",
-          "count": 279
-        },
-        {
-          "month": "2023-11",
-          "count": 270
-        },
-        {
-          "month": "2023-12",
-          "count": 269
-        },
-        {
-          "month": "2024-01",
-          "count": 271
-        },
-        {
-          "month": "2024-02",
-          "count": 261
-        },
-        {
-          "month": "2024-03",
-          "count": 243
-        },
-        {
-          "month": "2024-04",
-          "count": 271
-        },
-        {
-          "month": "2024-05",
-          "count": 279
-        },
-        {
-          "month": "2024-06",
-          "count": 269
-        },
-        {
-          "month": "2024-07",
-          "count": 280
-        },
-        {
-          "month": "2024-08",
-          "count": 279
-        },
-        {
-          "month": "2024-09",
-          "count": 269
-        },
-        {
-          "month": "2024-10",
-          "count": 280
-        },
-        {
-          "month": "2024-11",
-          "count": 270
-        },
-        {
-          "month": "2024-12",
-          "count": 279
-        },
-        {
-          "month": "2025-01",
-          "count": 279
-        },
-        {
-          "month": "2025-02",
-          "count": 252
-        },
-        {
-          "month": "2025-03",
-          "count": 278
-        },
-        {
-          "month": "2025-04",
-          "count": 244
-        },
-        {
-          "month": "2025-05",
-          "count": 279
-        },
-        {
-          "month": "2025-06",
-          "count": 269
-        },
-        {
-          "month": "2025-07",
-          "count": 280
-        },
-        {
-          "month": "2025-08",
-          "count": 278
-        },
-        {
-          "month": "2025-09",
-          "count": 271
-        },
-        {
-          "month": "2025-10",
-          "count": 279
-        },
-        {
-          "month": "2025-11",
-          "count": 269
-        },
-        {
-          "month": "2025-12",
-          "count": 280
-        },
-        {
-          "month": "2026-01",
-          "count": 279
-        },
-        {
-          "month": "2026-02",
-          "count": 252
-        },
-        {
-          "month": "2026-03",
-          "count": 279
-        },
-        {
-          "month": "2026-04",
-          "count": 243
-        },
-        {
-          "month": "2026-05",
-          "count": 278
-        },
-        {
-          "month": "2026-06",
-          "count": 271
-        },
-        {
-          "month": "2026-07",
-          "count": 279
-        },
-        {
-          "month": "2026-08",
-          "count": 278
-        },
-        {
-          "month": "2026-09",
-          "count": 271
-        },
-        {
-          "month": "2026-10",
-          "count": 279
-        },
-        {
-          "month": "2026-11",
-          "count": 269
-        },
-        {
-          "month": "2026-12",
-          "count": 135
-        }
-      ],
-      "conflicts": [
-        {
-          "gameId": "2d",
-          "date": "2026-08-12",
-          "drawTime": "2PM",
-          "combination": "30-23",
-          "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/08"
-        }
-      ],
-      "counts": {
-        "642": {
-          "LegacyUnverified": 992,
-          "Provisional": 0,
-          "OfficialConfirmed": 643
-        },
-        "645": {
-          "LegacyUnverified": 996,
-          "Provisional": 0,
-          "OfficialConfirmed": 645
-        },
-        "649": {
-          "LegacyUnverified": 990,
-          "Provisional": 0,
-          "OfficialConfirmed": 645
-        },
-        "655": {
-          "LegacyUnverified": 996,
-          "Provisional": 0,
-          "OfficialConfirmed": 646
-        },
-        "658": {
-          "LegacyUnverified": 942,
-          "Provisional": 0,
-          "OfficialConfirmed": 634
-        },
-        "3d": {
-          "LegacyUnverified": 6855,
-          "Provisional": 0,
-          "OfficialConfirmed": 4509
-        },
-        "2d": {
-          "LegacyUnverified": 6853,
-          "Provisional": 0,
-          "OfficialConfirmed": 4509
-        },
-        "4d": {
-          "LegacyUnverified": 932,
-          "Provisional": 0,
-          "OfficialConfirmed": 645
-        },
-        "6d": {
-          "LegacyUnverified": 926,
-          "Provisional": 0,
-          "OfficialConfirmed": 643
-        }
-      }
+    "backfill": {
+      "nextDate": "2016-03-24",
+      "lastCheckedDate": "2016-03-23"
     },
-    "unresolved": [
-      "Partner history before 2023 unavailable (HTTP 404). Main PCSO direct requests blocked (HTTP 403).",
-      "Monthly availability does not prove every scheduled draw was held. Missing draws remain explicit gaps."
-    ]
+    "lastRun": [
+      {
+        "start": "2026-12-10",
+        "end": "2026-12-16",
+        "kind": "recent",
+        "checkedAt": "2026-12-16T01:48:45.180Z",
+        "status": "success",
+        "drawCount": 54
+      },
+      {
+        "start": "2016-03-24",
+        "end": "2016-03-24",
+        "kind": "backfill",
+        "checkedAt": "2026-12-16T01:48:45.180Z",
+        "status": "failed",
+        "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+      },
+      {
+        "provider": "https://lottobalita.com/3d-lotto/",
+        "date": "2026-12-16",
+        "status": "success",
+        "drawCount": 0
+      },
+      {
+        "provider": "https://lottobalita.com/2d-lotto/",
+        "date": "2026-12-16",
+        "status": "success",
+        "drawCount": 0
+      }
+    ],
+    "counts": {
+      "642": {
+        "LegacyUnverified": 992,
+        "Provisional": 0,
+        "OfficialConfirmed": 643
+      },
+      "645": {
+        "LegacyUnverified": 996,
+        "Provisional": 0,
+        "OfficialConfirmed": 645
+      },
+      "649": {
+        "LegacyUnverified": 990,
+        "Provisional": 0,
+        "OfficialConfirmed": 645
+      },
+      "655": {
+        "LegacyUnverified": 996,
+        "Provisional": 0,
+        "OfficialConfirmed": 646
+      },
+      "658": {
+        "LegacyUnverified": 942,
+        "Provisional": 0,
+        "OfficialConfirmed": 634
+      },
+      "3d": {
+        "LegacyUnverified": 6855,
+        "Provisional": 0,
+        "OfficialConfirmed": 4509
+      },
+      "2d": {
+        "LegacyUnverified": 6853,
+        "Provisional": 0,
+        "OfficialConfirmed": 4509
+      },
+      "4d": {
+        "LegacyUnverified": 932,
+        "Provisional": 0,
+        "OfficialConfirmed": 645
+      },
+      "6d": {
+        "LegacyUnverified": 926,
+        "Provisional": 0,
+        "OfficialConfirmed": 643
+      }
+    }
   },
   "draws": [
     {
@@ -268,13 +91,13 @@
       "date": "2026-12-15",
       "drawTime": "9PM",
       "combination": "34-39-55-14-40-12",
-      "jackpotCentavos": null,
-      "winners": null,
+      "jackpotCentavos": 73094167539,
+      "winners": 0,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/12",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.244Z",
-      "revision": "2a26ce41dc7a2f81670e67f0",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T01:48:48.195Z",
+      "revision": "7bc50384fd8adba69833af31",
       "conflict": false
     },
     {
@@ -285,10 +108,10 @@
       "jackpotCentavos": 71319455289,
       "winners": 0,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/12",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.244Z",
-      "revision": "b2236c73d3bd8ec6f2c09763",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T01:48:48.196Z",
+      "revision": "9ae1c850150014f0c3c22797",
       "conflict": false
     },
     {
@@ -299,10 +122,10 @@
       "jackpotCentavos": 69578706771,
       "winners": 0,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/12",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.244Z",
-      "revision": "44d650f8b29f4835a93466e0",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T01:48:48.197Z",
+      "revision": "5cf25d41724989155ec49e87",
       "conflict": false
     },
     {
