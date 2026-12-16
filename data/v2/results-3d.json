@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T16:22:35.537Z",
+  "generatedAt": "2026-12-16T16:25:18.650Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -9,10 +9,10 @@
     },
     "lastRun": [
       {
-        "start": "2026-12-16",
-        "end": "2026-12-16",
+        "start": "2026-08-12",
+        "end": "2026-08-12",
         "kind": "recent",
-        "checkedAt": "2026-12-16T16:22:35.537Z",
+        "checkedAt": "2026-12-16T16:25:18.650Z",
         "status": "success",
         "drawCount": 9
       },
@@ -5378,10 +5378,10 @@
       "jackpotCentavos": null,
       "winners": 577,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/08",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.223Z",
-      "revision": "51f9028341453fb0865c9793",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T16:25:19.747Z",
+      "revision": "8336fe27febd73ecfe3bc849",
       "conflict": false
     },
     {
@@ -5392,10 +5392,10 @@
       "jackpotCentavos": null,
       "winners": 214,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/08",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.223Z",
-      "revision": "6fd27b3407ed32db19330973",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T16:25:19.747Z",
+      "revision": "df747f4c1b4939129ea0e529",
       "conflict": false
     },
     {
@@ -5406,10 +5406,10 @@
       "jackpotCentavos": null,
       "winners": 373,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/08",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.223Z",
-      "revision": "e89d015c53b2ed5ed2986891",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T16:25:19.747Z",
+      "revision": "582f3902545f45144d3e3841",
       "conflict": false
     },
     {

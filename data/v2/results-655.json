@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T16:22:35.537Z",
+  "generatedAt": "2026-12-16T16:25:18.650Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -9,10 +9,10 @@
     },
     "lastRun": [
       {
-        "start": "2026-12-16",
-        "end": "2026-12-16",
+        "start": "2026-08-12",
+        "end": "2026-08-12",
         "kind": "recent",
-        "checkedAt": "2026-12-16T16:22:35.537Z",
+        "checkedAt": "2026-12-16T16:25:18.650Z",
         "status": "success",
         "drawCount": 9
       },
@@ -842,10 +842,10 @@
       "jackpotCentavos": 12841404839,
       "winners": 0,
       "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://lottomatik.pcso.gov.ph/lotto-results/2026/08",
-      "provider": "PCSO LottoMatik",
-      "observedAt": "2026-12-15T23:04:10.223Z",
-      "revision": "a8320823ae3042c535ed653f",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T16:25:19.746Z",
+      "revision": "045c327eba8fbf6e8cf230f5",
       "conflict": false
     },
     {

@@ -6,6 +6,26 @@
   },
   "queries": [
     {
+      "start": "2026-08-12",
+      "end": "2026-08-12",
+      "kind": "recent",
+      "checkedAt": "2026-12-16T16:25:18.650Z",
+      "status": "success",
+      "drawCount": 9
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-17",
+      "status": "failed",
+      "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-17",
+      "status": "failed",
+      "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
+    },
+    {
       "start": "2026-12-16",
       "end": "2026-12-16",
       "kind": "recent",
@@ -684,31 +704,9 @@
       "date": "2026-12-07",
       "status": "success",
       "drawCount": 0
-    },
-    {
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "kind": "recent",
-      "checkedAt": "2026-12-06T22:17:16.419Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-03-01",
-      "end": "2016-03-01",
-      "kind": "backfill",
-      "checkedAt": "2026-12-06T22:17:16.419Z",
-      "status": "success",
-      "drawCount": 9
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-07",
-      "status": "success",
-      "drawCount": 0
     }
   ],
-  "updatedAt": "2026-12-16T16:22:35.537Z",
+  "updatedAt": "2026-12-16T16:25:18.650Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
