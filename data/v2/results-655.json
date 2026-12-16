@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T05:42:31.688Z",
+  "generatedAt": "2026-12-16T16:22:35.537Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -9,32 +9,24 @@
     },
     "lastRun": [
       {
-        "start": "2026-12-10",
+        "start": "2026-12-16",
         "end": "2026-12-16",
         "kind": "recent",
-        "checkedAt": "2026-12-16T05:42:31.688Z",
+        "checkedAt": "2026-12-16T16:22:35.537Z",
         "status": "success",
-        "drawCount": 54
-      },
-      {
-        "start": "2016-03-24",
-        "end": "2016-03-24",
-        "kind": "backfill",
-        "checkedAt": "2026-12-16T05:42:31.688Z",
-        "status": "failed",
-        "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+        "drawCount": 9
       },
       {
         "provider": "https://lottobalita.com/3d-lotto/",
-        "date": "2026-12-16",
-        "status": "success",
-        "drawCount": 0
+        "date": "2026-12-17",
+        "status": "failed",
+        "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
       },
       {
         "provider": "https://lottobalita.com/2d-lotto/",
-        "date": "2026-12-16",
-        "status": "success",
-        "drawCount": 0
+        "date": "2026-12-17",
+        "status": "failed",
+        "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
       }
     ],
     "counts": {
@@ -46,7 +38,7 @@
       "645": {
         "LegacyUnverified": 996,
         "Provisional": 0,
-        "OfficialConfirmed": 645
+        "OfficialConfirmed": 646
       },
       "649": {
         "LegacyUnverified": 990,
@@ -56,7 +48,7 @@
       "655": {
         "LegacyUnverified": 996,
         "Provisional": 0,
-        "OfficialConfirmed": 646
+        "OfficialConfirmed": 647
       },
       "658": {
         "LegacyUnverified": 942,
@@ -66,17 +58,17 @@
       "3d": {
         "LegacyUnverified": 6855,
         "Provisional": 0,
-        "OfficialConfirmed": 4509
+        "OfficialConfirmed": 4512
       },
       "2d": {
         "LegacyUnverified": 6853,
         "Provisional": 0,
-        "OfficialConfirmed": 4509
+        "OfficialConfirmed": 4512
       },
       "4d": {
         "LegacyUnverified": 932,
         "Provisional": 0,
-        "OfficialConfirmed": 645
+        "OfficialConfirmed": 646
       },
       "6d": {
         "LegacyUnverified": 926,
@@ -86,6 +78,20 @@
     }
   },
   "draws": [
+    {
+      "gameId": "655",
+      "date": "2026-12-16",
+      "drawTime": "9PM",
+      "combination": "11-42-53-30-46-02",
+      "jackpotCentavos": 5048553755,
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2026-12-16T16:22:36.545Z",
+      "revision": "9de4ca6313e27347675ce568",
+      "conflict": false
+    },
     {
       "gameId": "655",
       "date": "2026-12-14",
