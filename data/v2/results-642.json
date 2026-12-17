@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T18:11:00.259Z",
+  "generatedAt": "2026-12-17T19:39:00.977Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -12,7 +12,7 @@
         "start": "2026-12-12",
         "end": "2026-12-18",
         "kind": "recent",
-        "checkedAt": "2026-12-17T18:11:00.259Z",
+        "checkedAt": "2026-12-17T19:39:00.977Z",
         "status": "success",
         "drawCount": 54
       },
@@ -20,7 +20,7 @@
         "start": "2016-03-24",
         "end": "2016-03-24",
         "kind": "backfill",
-        "checkedAt": "2026-12-17T18:11:00.259Z",
+        "checkedAt": "2026-12-17T19:39:00.977Z",
         "status": "failed",
         "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
       },
