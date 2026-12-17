@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T14:56:45.206Z",
+  "generatedAt": "2026-12-17T18:11:00.259Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -9,20 +9,32 @@
     },
     "lastRun": [
       {
-        "start": "2026-12-11",
-        "end": "2026-12-17",
+        "start": "2026-12-12",
+        "end": "2026-12-18",
         "kind": "recent",
-        "checkedAt": "2026-12-17T14:56:45.206Z",
+        "checkedAt": "2026-12-17T18:11:00.259Z",
         "status": "success",
-        "drawCount": 63
+        "drawCount": 54
       },
       {
         "start": "2016-03-24",
         "end": "2016-03-24",
         "kind": "backfill",
-        "checkedAt": "2026-12-17T14:56:45.206Z",
+        "checkedAt": "2026-12-17T18:11:00.259Z",
         "status": "failed",
         "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+      },
+      {
+        "provider": "https://lottobalita.com/3d-lotto/",
+        "date": "2026-12-18",
+        "status": "success",
+        "drawCount": 0
+      },
+      {
+        "provider": "https://lottobalita.com/2d-lotto/",
+        "date": "2026-12-18",
+        "status": "success",
+        "drawCount": 0
       }
     ],
     "counts": {
@@ -827,132 +839,6 @@
       "provider": "PCSO",
       "observedAt": "2026-12-16T01:48:48.196Z",
       "revision": "7fcedaaffdef422435080e95",
-      "conflict": false
-    },
-    {
-      "gameId": "2d",
-      "date": "2026-12-11",
-      "drawTime": "2PM",
-      "combination": "25-11",
-      "jackpotCentavos": null,
-      "winners": 247,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "f741f3d664839a3f6bcd5048",
-      "conflict": false
-    },
-    {
-      "gameId": "2d",
-      "date": "2026-12-11",
-      "drawTime": "5PM",
-      "combination": "31-17",
-      "jackpotCentavos": null,
-      "winners": 63,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "b72f6776c6f16b408eac6cf5",
-      "conflict": false
-    },
-    {
-      "gameId": "2d",
-      "date": "2026-12-11",
-      "drawTime": "9PM",
-      "combination": "03-08",
-      "jackpotCentavos": null,
-      "winners": 996,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "2761d474e70c5351c2bd84af",
-      "conflict": false
-    },
-    {
-      "gameId": "3d",
-      "date": "2026-12-11",
-      "drawTime": "2PM",
-      "combination": "3-7-1",
-      "jackpotCentavos": null,
-      "winners": 244,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "9d3b73add2db99196935a09f",
-      "conflict": false
-    },
-    {
-      "gameId": "3d",
-      "date": "2026-12-11",
-      "drawTime": "5PM",
-      "combination": "6-4-0",
-      "jackpotCentavos": null,
-      "winners": 150,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "0c844fe6aef7d3ccb07599fe",
-      "conflict": false
-    },
-    {
-      "gameId": "3d",
-      "date": "2026-12-11",
-      "drawTime": "9PM",
-      "combination": "7-9-6",
-      "jackpotCentavos": null,
-      "winners": 279,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "0dd28efc98a60d5169dbfcc4",
-      "conflict": false
-    },
-    {
-      "gameId": "4d",
-      "date": "2026-12-11",
-      "drawTime": "9PM",
-      "combination": "3-5-3-5",
-      "jackpotCentavos": null,
-      "winners": 46,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "77771c7170d27c53c0622dc3",
-      "conflict": false
-    },
-    {
-      "gameId": "645",
-      "date": "2026-12-11",
-      "drawTime": "9PM",
-      "combination": "06-13-24-34-27-18",
-      "jackpotCentavos": 2521584392,
-      "winners": 0,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "c328dd2ddd27271c263dcb60",
-      "conflict": false
-    },
-    {
-      "gameId": "658",
-      "date": "2026-12-11",
-      "drawTime": "9PM",
-      "combination": "29-04-21-33-17-49",
-      "jackpotCentavos": 69578706771,
-      "winners": 0,
-      "confirmation": "OfficialConfirmed",
-      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
-      "provider": "PCSO",
-      "observedAt": "2026-12-16T01:48:48.197Z",
-      "revision": "5cf25d41724989155ec49e87",
       "conflict": false
     }
   ]
