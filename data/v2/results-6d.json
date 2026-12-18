@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T11:51:05.844Z",
+  "generatedAt": "2026-12-18T16:42:27.967Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -9,10 +9,10 @@
     },
     "lastRun": [
       {
-        "start": "2026-12-12",
-        "end": "2026-12-18",
+        "start": "2026-12-13",
+        "end": "2026-12-19",
         "kind": "recent",
-        "checkedAt": "2026-12-18T11:51:05.844Z",
+        "checkedAt": "2026-12-18T16:42:27.967Z",
         "status": "success",
         "drawCount": 54
       },
@@ -20,19 +20,19 @@
         "start": "2016-03-24",
         "end": "2016-03-24",
         "kind": "backfill",
-        "checkedAt": "2026-12-18T11:51:05.844Z",
+        "checkedAt": "2026-12-18T16:42:27.967Z",
         "status": "failed",
         "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
       },
       {
         "provider": "https://lottobalita.com/3d-lotto/",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "status": "success",
         "drawCount": 0
       },
       {
         "provider": "https://lottobalita.com/2d-lotto/",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "status": "success",
         "drawCount": 0
       }
@@ -46,7 +46,7 @@
       "645": {
         "LegacyUnverified": 996,
         "Provisional": 0,
-        "OfficialConfirmed": 646
+        "OfficialConfirmed": 647
       },
       "649": {
         "LegacyUnverified": 990,
@@ -61,22 +61,22 @@
       "658": {
         "LegacyUnverified": 942,
         "Provisional": 0,
-        "OfficialConfirmed": 634
+        "OfficialConfirmed": 635
       },
       "3d": {
         "LegacyUnverified": 6855,
         "Provisional": 0,
-        "OfficialConfirmed": 4515
+        "OfficialConfirmed": 4518
       },
       "2d": {
         "LegacyUnverified": 6853,
         "Provisional": 0,
-        "OfficialConfirmed": 4515
+        "OfficialConfirmed": 4518
       },
       "4d": {
         "LegacyUnverified": 932,
         "Provisional": 0,
-        "OfficialConfirmed": 646
+        "OfficialConfirmed": 647
       },
       "6d": {
         "LegacyUnverified": 926,
