@@ -9,6 +9,34 @@
       "start": "2026-12-14",
       "end": "2026-12-20",
       "kind": "recent",
+      "checkedAt": "2026-12-20T11:28:07.559Z",
+      "status": "success",
+      "drawCount": 55
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-20T11:28:07.559Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-20",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-20",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "kind": "recent",
       "checkedAt": "2026-12-20T07:44:50.116Z",
       "status": "success",
       "drawCount": 55
@@ -680,37 +708,9 @@
       "checkedAt": "2026-12-16T16:22:35.537Z",
       "status": "success",
       "drawCount": 9
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-17",
-      "status": "failed",
-      "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-17",
-      "status": "failed",
-      "error": "Hostname/IP does not match certificate's altnames: Host: lottobalita.com. is not in the cert's altnames: DNS:forbiddenaccess.globe.com.ph"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-16",
-      "kind": "recent",
-      "checkedAt": "2026-12-16T05:42:31.688Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-16T05:42:31.688Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     }
   ],
-  "updatedAt": "2026-12-20T07:44:50.116Z",
+  "updatedAt": "2026-12-20T11:28:07.559Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
