@@ -6,6 +6,34 @@
   },
   "queries": [
     {
+      "start": "2026-12-18",
+      "end": "2026-12-24",
+      "kind": "recent",
+      "checkedAt": "2026-12-23T19:27:47.403Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-23T19:27:47.403Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-24",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-24",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
       "start": "2026-12-17",
       "end": "2026-12-23",
       "kind": "recent",
@@ -670,34 +698,6 @@
       "end": "2016-03-24",
       "kind": "backfill",
       "checkedAt": "2026-12-19T11:20:08.059Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-19",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-19",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "start": "2026-12-13",
-      "end": "2026-12-19",
-      "kind": "recent",
-      "checkedAt": "2026-12-19T05:58:41.155Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-19T05:58:41.155Z",
       "status": "failed",
       "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     },
@@ -714,7 +714,7 @@
       "drawCount": 0
     }
   ],
-  "updatedAt": "2026-12-23T15:37:38.513Z",
+  "updatedAt": "2026-12-23T19:27:47.403Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
