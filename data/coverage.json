@@ -9,6 +9,22 @@
       "start": "2026-12-17",
       "end": "2026-12-23",
       "kind": "recent",
+      "checkedAt": "2026-12-23T15:37:38.513Z",
+      "status": "success",
+      "drawCount": 63
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-23T15:37:38.513Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "kind": "recent",
       "checkedAt": "2026-12-23T12:57:22.068Z",
       "status": "success",
       "drawCount": 54
@@ -696,25 +712,9 @@
       "date": "2026-12-19",
       "status": "success",
       "drawCount": 0
-    },
-    {
-      "start": "2026-12-13",
-      "end": "2026-12-19",
-      "kind": "recent",
-      "checkedAt": "2026-12-19T00:18:13.300Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-19T00:18:13.300Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     }
   ],
-  "updatedAt": "2026-12-23T12:57:22.068Z",
+  "updatedAt": "2026-12-23T15:37:38.513Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
