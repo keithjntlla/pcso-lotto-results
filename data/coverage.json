@@ -6,6 +6,34 @@
   },
   "queries": [
     {
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "kind": "recent",
+      "checkedAt": "2026-12-24T17:35:55.800Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-24T17:35:55.800Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-25",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-25",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
       "start": "2026-12-18",
       "end": "2026-12-24",
       "kind": "recent",
@@ -682,39 +710,11 @@
       "end": "2016-03-24",
       "kind": "backfill",
       "checkedAt": "2026-12-20T01:43:49.705Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-20",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-20",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "kind": "recent",
-      "checkedAt": "2026-12-19T22:51:12.127Z",
-      "status": "success",
-      "drawCount": 55
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-19T22:51:12.127Z",
       "status": "failed",
       "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     }
   ],
-  "updatedAt": "2026-12-24T13:02:23.414Z",
+  "updatedAt": "2026-12-24T17:35:55.800Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
