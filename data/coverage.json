@@ -9,6 +9,34 @@
       "start": "2026-12-19",
       "end": "2026-12-25",
       "kind": "recent",
+      "checkedAt": "2026-12-25T02:55:38.361Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2026-12-25T02:55:38.361Z",
+      "status": "failed",
+      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2026-12-25",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2026-12-25",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "kind": "recent",
       "checkedAt": "2026-12-24T22:35:57.417Z",
       "status": "success",
       "drawCount": 54
@@ -680,41 +708,9 @@
       "date": "2026-12-21",
       "status": "success",
       "drawCount": 0
-    },
-    {
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "kind": "recent",
-      "checkedAt": "2026-12-20T14:09:58.364Z",
-      "status": "success",
-      "drawCount": 63
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-20T14:09:58.364Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "kind": "recent",
-      "checkedAt": "2026-12-20T11:28:07.559Z",
-      "status": "success",
-      "drawCount": 55
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-20T11:28:07.559Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     }
   ],
-  "updatedAt": "2026-12-24T22:35:57.417Z",
+  "updatedAt": "2026-12-25T02:55:38.361Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
