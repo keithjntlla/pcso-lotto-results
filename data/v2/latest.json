@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:56:55.840Z",
+  "generatedAt": "2027-01-01T14:19:03.745Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -12,29 +12,17 @@
         "start": "2026-12-26",
         "end": "2027-01-01",
         "kind": "recent",
-        "checkedAt": "2027-01-01T07:56:55.840Z",
+        "checkedAt": "2027-01-01T14:19:03.745Z",
         "status": "success",
-        "drawCount": 54
+        "drawCount": 63
       },
       {
         "start": "2016-03-24",
         "end": "2016-03-24",
         "kind": "backfill",
-        "checkedAt": "2027-01-01T07:56:55.840Z",
+        "checkedAt": "2027-01-01T14:19:03.745Z",
         "status": "failed",
         "error": "Official form does not support StartYear 2016; PCSO LottoMatik HTTP 404 for 2016-03"
-      },
-      {
-        "provider": "https://lottobalita.com/3d-lotto/",
-        "date": "2027-01-01",
-        "status": "success",
-        "drawCount": 0
-      },
-      {
-        "provider": "https://lottobalita.com/2d-lotto/",
-        "date": "2027-01-01",
-        "status": "success",
-        "drawCount": 0
       }
     ],
     "counts": {
@@ -46,7 +34,7 @@
       "645": {
         "LegacyUnverified": 996,
         "Provisional": 0,
-        "OfficialConfirmed": 652
+        "OfficialConfirmed": 653
       },
       "649": {
         "LegacyUnverified": 990,
@@ -61,22 +49,22 @@
       "658": {
         "LegacyUnverified": 942,
         "Provisional": 0,
-        "OfficialConfirmed": 640
+        "OfficialConfirmed": 641
       },
       "3d": {
         "LegacyUnverified": 6855,
         "Provisional": 0,
-        "OfficialConfirmed": 4557
+        "OfficialConfirmed": 4560
       },
       "2d": {
         "LegacyUnverified": 6853,
         "Provisional": 0,
-        "OfficialConfirmed": 4557
+        "OfficialConfirmed": 4560
       },
       "4d": {
         "LegacyUnverified": 932,
         "Provisional": 0,
-        "OfficialConfirmed": 652
+        "OfficialConfirmed": 653
       },
       "6d": {
         "LegacyUnverified": 926,
@@ -86,6 +74,132 @@
     }
   },
   "draws": [
+    {
+      "gameId": "2d",
+      "date": "2027-01-01",
+      "drawTime": "2PM",
+      "combination": "12-27",
+      "jackpotCentavos": null,
+      "winners": 318,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "685e33fbfc60da536844e479",
+      "conflict": false
+    },
+    {
+      "gameId": "2d",
+      "date": "2027-01-01",
+      "drawTime": "5PM",
+      "combination": "08-15",
+      "jackpotCentavos": null,
+      "winners": 112,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "0e5d32b35e7b246f5ac6802c",
+      "conflict": false
+    },
+    {
+      "gameId": "2d",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "04-28",
+      "jackpotCentavos": null,
+      "winners": 357,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "d0e8fd6225af36b093aca594",
+      "conflict": false
+    },
+    {
+      "gameId": "3d",
+      "date": "2027-01-01",
+      "drawTime": "2PM",
+      "combination": "5-7-4",
+      "jackpotCentavos": null,
+      "winners": 40,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "79a03a8be044ac2a3a17fc6c",
+      "conflict": false
+    },
+    {
+      "gameId": "3d",
+      "date": "2027-01-01",
+      "drawTime": "5PM",
+      "combination": "2-6-4",
+      "jackpotCentavos": null,
+      "winners": 42,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "c4fc992cb3508ff5c240ba57",
+      "conflict": false
+    },
+    {
+      "gameId": "3d",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "4-9-9",
+      "jackpotCentavos": null,
+      "winners": 85,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "8052ef94a8084af92159b150",
+      "conflict": false
+    },
+    {
+      "gameId": "4d",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "1-5-1-9",
+      "jackpotCentavos": null,
+      "winners": 78,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "e96a0d7c8ab9c331567987ee",
+      "conflict": false
+    },
+    {
+      "gameId": "645",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "09-32-30-39-33-40",
+      "jackpotCentavos": 1500000000,
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.338Z",
+      "revision": "2af6368395e9d510994e9d0f",
+      "conflict": false
+    },
+    {
+      "gameId": "658",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "10-24-22-40-50-04",
+      "jackpotCentavos": 50052707994,
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.337Z",
+      "revision": "c9fab9bde717d28e2aa5501f",
+      "conflict": false
+    },
     {
       "gameId": "2d",
       "date": "2026-12-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:56:55.840Z",
+  "generatedAt": "2027-01-01T14:19:03.745Z",
   "coverage": {
     "historicalStart": "2016-01-01",
     "backfill": {
@@ -12,29 +12,17 @@
         "start": "2026-12-26",
         "end": "2027-01-01",
         "kind": "recent",
-        "checkedAt": "2027-01-01T07:56:55.840Z",
+        "checkedAt": "2027-01-01T14:19:03.745Z",
         "status": "success",
-        "drawCount": 54
+        "drawCount": 63
       },
       {
         "start": "2016-03-24",
         "end": "2016-03-24",
         "kind": "backfill",
-        "checkedAt": "2027-01-01T07:56:55.840Z",
+        "checkedAt": "2027-01-01T14:19:03.745Z",
         "status": "failed",
         "error": "Official form does not support StartYear 2016; PCSO LottoMatik HTTP 404 for 2016-03"
-      },
-      {
-        "provider": "https://lottobalita.com/3d-lotto/",
-        "date": "2027-01-01",
-        "status": "success",
-        "drawCount": 0
-      },
-      {
-        "provider": "https://lottobalita.com/2d-lotto/",
-        "date": "2027-01-01",
-        "status": "success",
-        "drawCount": 0
       }
     ],
     "counts": {
@@ -46,7 +34,7 @@
       "645": {
         "LegacyUnverified": 996,
         "Provisional": 0,
-        "OfficialConfirmed": 652
+        "OfficialConfirmed": 653
       },
       "649": {
         "LegacyUnverified": 990,
@@ -61,22 +49,22 @@
       "658": {
         "LegacyUnverified": 942,
         "Provisional": 0,
-        "OfficialConfirmed": 640
+        "OfficialConfirmed": 641
       },
       "3d": {
         "LegacyUnverified": 6855,
         "Provisional": 0,
-        "OfficialConfirmed": 4557
+        "OfficialConfirmed": 4560
       },
       "2d": {
         "LegacyUnverified": 6853,
         "Provisional": 0,
-        "OfficialConfirmed": 4557
+        "OfficialConfirmed": 4560
       },
       "4d": {
         "LegacyUnverified": 932,
         "Provisional": 0,
-        "OfficialConfirmed": 652
+        "OfficialConfirmed": 653
       },
       "6d": {
         "LegacyUnverified": 926,
@@ -86,6 +74,20 @@
     }
   },
   "draws": [
+    {
+      "gameId": "658",
+      "date": "2027-01-01",
+      "drawTime": "9PM",
+      "combination": "10-24-22-40-50-04",
+      "jackpotCentavos": 50052707994,
+      "winners": 0,
+      "confirmation": "OfficialConfirmed",
+      "sourceUrl": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+      "provider": "PCSO",
+      "observedAt": "2027-01-01T14:19:06.337Z",
+      "revision": "c9fab9bde717d28e2aa5501f",
+      "conflict": false
+    },
     {
       "gameId": "658",
       "date": "2026-12-29",

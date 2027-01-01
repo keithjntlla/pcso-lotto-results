@@ -9,6 +9,22 @@
       "start": "2026-12-26",
       "end": "2027-01-01",
       "kind": "recent",
+      "checkedAt": "2027-01-01T14:19:03.745Z",
+      "status": "success",
+      "drawCount": 63
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2027-01-01T14:19:03.745Z",
+      "status": "failed",
+      "error": "Official form does not support StartYear 2016; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "kind": "recent",
       "checkedAt": "2027-01-01T07:56:55.840Z",
       "status": "success",
       "drawCount": 54
@@ -700,21 +716,9 @@
       "checkedAt": "2026-12-27T06:55:23.238Z",
       "status": "failed",
       "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-27",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-27",
-      "status": "success",
-      "drawCount": 0
     }
   ],
-  "updatedAt": "2027-01-01T07:56:55.840Z",
+  "updatedAt": "2027-01-01T14:19:03.745Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
