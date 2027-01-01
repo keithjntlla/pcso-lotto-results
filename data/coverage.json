@@ -9,6 +9,34 @@
       "start": "2026-12-27",
       "end": "2027-01-02",
       "kind": "recent",
+      "checkedAt": "2027-01-01T21:23:30.880Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2027-01-01T21:23:30.880Z",
+      "status": "failed",
+      "error": "Official form does not support StartYear 2016; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2027-01-02",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2027-01-02",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "kind": "recent",
       "checkedAt": "2027-01-01T16:32:20.295Z",
       "status": "success",
       "drawCount": 54
@@ -684,41 +712,9 @@
       "date": "2026-12-28",
       "status": "success",
       "drawCount": 0
-    },
-    {
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "kind": "recent",
-      "checkedAt": "2026-12-27T15:10:31.302Z",
-      "status": "success",
-      "drawCount": 63
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-27T15:10:31.302Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "kind": "recent",
-      "checkedAt": "2026-12-27T12:28:57.811Z",
-      "status": "success",
-      "drawCount": 55
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-27T12:28:57.811Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
     }
   ],
-  "updatedAt": "2027-01-01T16:32:20.295Z",
+  "updatedAt": "2027-01-01T21:23:30.880Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
