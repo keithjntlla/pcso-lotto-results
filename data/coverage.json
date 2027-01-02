@@ -9,6 +9,34 @@
       "start": "2026-12-27",
       "end": "2027-01-02",
       "kind": "recent",
+      "checkedAt": "2027-01-02T12:52:36.190Z",
+      "status": "success",
+      "drawCount": 54
+    },
+    {
+      "start": "2016-03-24",
+      "end": "2016-03-24",
+      "kind": "backfill",
+      "checkedAt": "2027-01-02T12:52:36.190Z",
+      "status": "failed",
+      "error": "Official form does not support StartYear 2016; PCSO LottoMatik HTTP 404 for 2016-03"
+    },
+    {
+      "provider": "https://lottobalita.com/3d-lotto/",
+      "date": "2027-01-02",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "provider": "https://lottobalita.com/2d-lotto/",
+      "date": "2027-01-02",
+      "status": "success",
+      "drawCount": 0
+    },
+    {
+      "start": "2026-12-27",
+      "end": "2027-01-02",
+      "kind": "recent",
       "checkedAt": "2027-01-02T11:11:50.522Z",
       "status": "success",
       "drawCount": 54
@@ -684,37 +712,9 @@
       "checkedAt": "2026-12-28T15:18:48.534Z",
       "status": "failed",
       "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "start": "2026-12-22",
-      "end": "2026-12-28",
-      "kind": "recent",
-      "checkedAt": "2026-12-28T07:51:21.116Z",
-      "status": "success",
-      "drawCount": 54
-    },
-    {
-      "start": "2016-03-24",
-      "end": "2016-03-24",
-      "kind": "backfill",
-      "checkedAt": "2026-12-28T07:51:21.116Z",
-      "status": "failed",
-      "error": "PCSO LottoMatik HTTP 404 for 2016-03; PCSO LottoMatik HTTP 404 for 2016-03"
-    },
-    {
-      "provider": "https://lottobalita.com/3d-lotto/",
-      "date": "2026-12-28",
-      "status": "success",
-      "drawCount": 0
-    },
-    {
-      "provider": "https://lottobalita.com/2d-lotto/",
-      "date": "2026-12-28",
-      "status": "success",
-      "drawCount": 0
     }
   ],
-  "updatedAt": "2027-01-02T11:11:50.522Z",
+  "updatedAt": "2027-01-02T12:52:36.190Z",
   "unavailableRanges": [
     {
       "start": "2016-01-01",
